@@ -1,0 +1,21 @@
+transactionId,amount,referenceNumber,date,description,currency,accountNumber,customerName
+TXN001,1500.00,REF001,2024-01-15,Payment received,USD,ACC001,John Doe
+TXN002,2500.50,REF002,2024-01-16,Invoice payment,USD,ACC002,Jane Smith
+TXN003,3200.75,REF003,2024-01-17,Refund issued,USD,ACC003,Bob Johnson
+TXN004,1000.00,REF004,2024-01-18,Service charge,USD,ACC004,Alice Brown
+TXN005,4500.25,REF005,2024-01-19,Bulk transfer,USD,ACC005,Charlie Wilson
+TXN006,750.60,REF006,2024-01-20,Adjustment,USD,ACC006,Diana Martinez
+TXN007,2200.00,REF007,2024-01-21,Payment received,USD,ACC007,Edward Davis
+TXN008,5000.00,REF008,2024-01-22,Settlement,USD,ACC008,Fiona Taylor
+TXN009,1350.80,REF009,2024-01-23,Partial payment,USD,ACC009,George Anderson
+TXN010,2850.00,REF010,2024-01-24,Invoice payment,USD,ACC010,Hannah Thomas
+TXN011,1500.00,REF011,2024-01-25,Payment received,USD,ACC011,Isaac Jackson
+TXN012,3300.50,REF012,2024-01-26,Refund processed,USD,ACC012,Julia White
+TXN013,2100.75,REF013,2024-01-27,Transfer,USD,ACC013,Kevin Harris
+TXN014,4200.25,REF014,2024-01-28,Settlement,USD,ACC014,Laura Martin
+TXN015,1900.00,REF015,2024-01-29,Payment received,USD,ACC015,Michael Garcia
+TXN016,2600.00,REF016,2024-01-30,Invoice payment,USD,ACC016,Nancy Rodriguez
+TXN017,3500.50,REF017,2024-01-31,Bulk transfer,USD,ACC017,Oliver Lee
+TXN018,1200.75,REF018,2024-02-01,Service charge,USD,ACC018,Patricia Clark
+TXN019,4800.25,REF019,2024-02-02,Settlement,USD,ACC019,Quentin Lewis
+TXN020,2300.00,REF020,2024-02-03,Payment received,USD,ACC020,Rachel Walker

@@ -1,0 +1,97 @@
+{
+  "matchingRules": {
+    "exactMatch": {
+      "description": "Transaction ID must match exactly and amount must match exactly",
+      "fields": ["transactionId", "amount"],
+      "priority": 1,
+      "enabled": true
+    },
+    "partialMatch": {
+      "description": "Reference number must match with amount variance ±2%",
+      "fields": ["referenceNumber", "date", "amount"],
+      "amountVarianceTolerance": 0.02,
+      "dateVarianceTolerance": 86400000,
+      "dateVarianceToleranceDays": 1,
+      "priority": 2,
+      "enabled": true
+    },
+    "duplicateDetection": {
+      "description": "Same Transaction ID occurs more than once",
+      "fields": ["transactionId"],
+      "priority": 3,
+      "enabled": true
+    },
+    "unmatchedRecords": {
+      "description": "Records that do not match any rule",
+      "priority": 4,
+      "enabled": true
+    }
+  },
+  "fieldMappings": {
+    "mandatory": [
+      "transactionId",
+      "amount",
+      "referenceNumber",
+      "date"
+    ],
+    "optional": [
+      "description",
+      "currency",
+      "accountNumber",
+      "customerName"
+    ]
+  },
+  "validationRules": {
+    "transactionId": {
+      "required": true,
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 50,
+      "pattern": "^[a-zA-Z0-9_-]+$"
+    },
+    "amount": {
+      "required": true,
+      "type": "number",
+      "minimum": 0,
+      "decimalPlaces": 2
+    },
+    "referenceNumber": {
+      "required": true,
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "date": {
+      "required": true,
+      "type": "date",
+      "format": "YYYY-MM-DD or ISO8601"
+    },
+    "description": {
+      "required": false,
+      "type": "string",
+      "maxLength": 500
+    },
+    "currency": {
+      "required": false,
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "accountNumber": {
+      "required": false,
+      "type": "string",
+      "maxLength": 50
+    },
+    "customerName": {
+      "required": false,
+      "type": "string",
+      "maxLength": 100
+    }
+  },
+  "reconciliationRules": {
+    "conflictResolution": "manual",
+    "allowManualCorrection": true,
+    "requiresApproval": false,
+    "auditTrailRequired": true,
+    "immutableRecords": false
+  }
+}
